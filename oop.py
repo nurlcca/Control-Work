@@ -8,11 +8,6 @@
      #- Создайте методы для установки (set_age(age)) и получения (get_age()) возраста.
      #- Убедитесь, что возраст не может быть отрицательным (добавьте проверку).
 
-   # Пример использования: 
-        #p = Person()
-        #p.set_age(25)
-        #print(p.get_age())  # Вывод: 25
-        #p.set_age(-5)  # Должна быть ошибка или предупреждение
 class Person:
     def __init__(self):
         self._age = 0
@@ -43,14 +38,6 @@ if __name__ == "__main__":
      #- У класса Animal должен быть атрибут name и метод speak(), который возвращает строку "I am an animal".
      #- У класса Dog метод speak() должен возвращать "Woof".
      #- У класса Cat метод speak() должен возвращать "Meow".
-
-#Пример использования:
-#dog = Dog("Buddy")
-#cat = Cat("Kitty")
-
-#print(dog.name, dog.speak())  # Вывод: Buddy Woof
-#print(cat.name, cat.speak())  # Вывод: Kitty Meow
-
 class Animal:
     def __init__(self, name):
         self.name = name
@@ -83,14 +70,6 @@ print(cat.name, cat.speak())
      #- У Car метод возвращает "Car is driving".
      #- У Bicycle метод возвращает "Bicycle is pedaling".
      #- Напишите функцию move(vehicle), которая принимает объект и вызывает у него метод move().
-
-    #Пример использования:
-
-      #car = Car()
-      #bike = Bicycle()
-
-      #print(move(car))  # Вывод: Car is driving
-      #print(move(bike))  # Вывод: Bicycle is pedaling
 
 class Vehicle:
     def __init__(self, name):
@@ -151,5 +130,5 @@ class Circle(Shape):
 rect = Rectangle(10, 5)
 circle = Circle(7)
 
-print(rect.area())  # Вывод: 50
-print(circle.area())  # Вывод: ~153.94
+print(rect.area())
+print(circle.area()) 
